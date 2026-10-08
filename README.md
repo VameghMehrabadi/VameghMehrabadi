@@ -1,6 +1,6 @@
 # Hi, I'm Vamegh Mehrabadi 
 
-## 👨‍💻 About Me
+##  About Me
 AI programmer and backend developer | Interested in machine learning, data mining, and backend development | Specialized in **Deep Learning and NLP**
 
 ---
