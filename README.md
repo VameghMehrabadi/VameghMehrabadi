@@ -48,27 +48,27 @@ My goal is not just to train models, but to build complete systems that solve me
 
 <!-- ===================== TECH STACK ===================== -->
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 💻 Programming Languages
+###  Programming Languages
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=python,cpp,js" />
 </div>
 
-### ⚙️ Backend Development
+###  Backend Development
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
 </div>
 
-### 🌐 Frontend Development
+###  Frontend Development
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=html,css,react" />
 </div>
 
-### 🤖 AI & Machine Learning
+###  AI & Machine Learning
 
 <div align="left">
 
@@ -138,19 +138,19 @@ I continuously experiment with different ideas, technologies, and software devel
 
 ---
 
+
 <!-- ===================== GITHUB STATS ===================== -->
 
 ##  GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VameghMehrabadi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VameghMehrabadi&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=VameghMehrabadi&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/VameghMehrabadi">
+  <img width="65%" src="https://streak-stats.demolab.com/?user=VameghMehrabadi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</a>
 
 </div>
 
@@ -162,7 +162,9 @@ I continuously experiment with different ideas, technologies, and software devel
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VameghMehrabadi&theme=tokyo-night&hide_border=true&area=true" />
+<a href="https://github.com/VameghMehrabadi">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VameghMehrabadi&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" />
+</a>
 
 </div>
 
@@ -177,18 +179,19 @@ I'm always interested in connecting with developers, AI enthusiasts, and people 
 <div align="center">
 
 <a href="https://github.com/VameghMehrabadi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <a href="https://t.me/VameghMehrabadi">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 
 <a href="mailto:vameghmehrabadi@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
+
 
 ---
 
@@ -196,7 +199,7 @@ I'm always interested in connecting with developers, AI enthusiasts, and people 
 
 <div align="center">
 
-### 💡 Building intelligent solutions, one project at a time.
+###  Building intelligent solutions, one project at a time.
 
 **Thanks for visiting my GitHub profile!**
 
