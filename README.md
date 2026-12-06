@@ -21,7 +21,7 @@
 
 <!-- ===================== ABOUT ME ===================== -->
 
-## 👨‍💻 About Me
+##  About Me
 
 Hi! I'm **Vamegh Mehrabadi**, an AI Developer and Backend Engineer passionate about building intelligent systems and practical software solutions.
 
@@ -29,7 +29,7 @@ My main focus is on **Applied Artificial Intelligence, Machine Learning, Deep Le
 
 I enjoy working across the entire development process — from exploring datasets and experimenting with machine learning models to building backend services and integrating intelligent solutions into real-world applications.
 
-### 🧠 My Technical Interests
+###  My Technical Interests
 
 - **Artificial Intelligence:** Building practical AI-powered applications.
 - **Machine Learning:** Recommendation systems, predictive modeling, and model evaluation.
@@ -38,7 +38,7 @@ I enjoy working across the entire development process — from exploring dataset
 - **Data Mining:** Data exploration, preprocessing, and discovering meaningful patterns.
 - **Backend Engineering:** Developing APIs, application logic, and backend services.
 
-### 🎯 My Approach
+###  My Approach
 
 I believe in combining theoretical knowledge with practical engineering.
 
@@ -80,7 +80,7 @@ My goal is not just to train models, but to build complete systems that solve me
 
 </div>
 
-### 🔧 Tools & Technologies
+###  Tools & Technologies
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
@@ -90,11 +90,11 @@ My goal is not just to train models, but to build complete systems that solve me
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 Here are some of the projects I work on and explore through my GitHub repositories.
 
-### 🧩 Autism Assistant
+###  Autism Assistant
 
 <a href="https://github.com/VameghMehrabadi/autism-assistant">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=VameghMehrabadi&repo=autism-assistant&theme=tokyonight&hide_border=true&description_lines_count=3" />
@@ -124,7 +124,7 @@ An NLP-focused research and data preparation project aimed at developing an inte
 
 <br/>
 
-### 🔍 Explore More Projects
+###  Explore More Projects
 
 I continuously experiment with different ideas, technologies, and software development approaches.
 
@@ -140,7 +140,7 @@ I continuously experiment with different ideas, technologies, and software devel
 
 <!-- ===================== GITHUB STATS ===================== -->
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -158,7 +158,7 @@ I continuously experiment with different ideas, technologies, and software devel
 
 <!-- ===================== CONTRIBUTIONS ===================== -->
 
-## 📈 Contribution Activity
+##  Contribution Activity
 
 <div align="center">
 
@@ -170,7 +170,7 @@ I continuously experiment with different ideas, technologies, and software devel
 
 <!-- ===================== CONNECT ===================== -->
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always interested in connecting with developers, AI enthusiasts, and people working on innovative technology.
 
