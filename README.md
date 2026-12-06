@@ -97,7 +97,6 @@ Here are some of the projects I work on and explore through my GitHub repositori
 ###  Autism Assistant
 
 <a href="https://github.com/VameghMehrabadi/autism-assistant">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=VameghMehrabadi&repo=autism-assistant&theme=tokyonight&hide_border=true&description_lines_count=3" />
 </a>
 
 **Semantic Labeling & Gap Analysis on MentalChat16K**
